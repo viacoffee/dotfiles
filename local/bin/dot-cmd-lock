@@ -1,12 +1,22 @@
 #!/bin/bash
 set -euo pipefail
 
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
 XDG_SESSION_ID="${XDG_SESSION_ID:-$(loginctl show-session auto --property=Id --value)}"
 : "${XDG_SESSION_ID:?could not determine the graphical session}"
 
 systemctl --user start swayidle.service
 # signal kara for bar update
-pkill -RTMIN+1 -x kara
-loginctl lock-session "$XDG_SESSION_ID"
+pkill -RTMIN+1 -x kara || true
+# A newly started swayidle can miss Lock signals before subscribing to logind.
+# The launcher uses flock to discard requests while hyprlock is running.
+for delay in 0.1 0.2 0.4 0.8 1.6 2; do
+  loginctl lock-session "$XDG_SESSION_ID"
+  sleep "$delay"
+  if [[ "$(loginctl show-session "$XDG_SESSION_ID" --property=LockedHint --value)" == yes ]]; then
+    exit 0
+  fi
+done
+
+printf 'Could not confirm session lock\n' >&2
+exit 1
