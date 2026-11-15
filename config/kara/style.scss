@@ -24,12 +24,12 @@ bar {
     #screenrecord { color: $danger; }
 
     #time {
-        padding: 6px 0 0;
+        padding: 6px 0;
         font-size: 14px;
     }
     #date {
         color: $muted;
-        padding: 6px 0 6px;
+        padding: 0 0 8px;
         font-size: 14px;
     }
 
@@ -46,7 +46,7 @@ bar {
     }
 
     #battery {
-        padding: 0 0 6px;
+        padding: 6px 0;
 
         .warning { color: $warning; }
         .critical { color: $danger; }
@@ -56,6 +56,10 @@ bar {
         font-size: 11px;
         line-height: 18px;
         padding: 6px 0;
+    }
+
+    #tray {
+        padding: 3px 0;
     }
 }
 
