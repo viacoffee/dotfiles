@@ -34,6 +34,7 @@ limine-mkinitcpio-hook
 limine-snapper-sync
 lsd
 lsof
+man-pages
 mpv
 nautilus
 neovim
