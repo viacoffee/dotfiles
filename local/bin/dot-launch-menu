@@ -9,9 +9,9 @@ exec bemenu \
   --no-overlap \
   --border 0 \
   --border-radius 0 \
-  --nb '#1b212aff' --nf '#c9cfda' \
-  --tb '#1b212aff' --tf '#d9a86c' \
-  --fb '#1b212aff' --ff '#c9cfda' \
-  --hb '#1b212aff' --hf '#d9a86c' \
-  --sb '#1b212aff' --sf '#d9a86c' \
-  --ab '#1b212aff' --af '#c9cfda'
+  --nb '#1e2026ff' --nf '#dadee6' \
+  --tb '#1e2026ff' --tf '#d8bd6d' \
+  --fb '#1e2026ff' --ff '#dadee6' \
+  --hb '#1e2026ff' --hf '#d8bd6d' \
+  --sb '#1e2026ff' --sf '#d8bd6d' \
+  --ab '#1e2026ff' --af '#dadee6'

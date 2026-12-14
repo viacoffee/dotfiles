@@ -105,7 +105,7 @@ output "HDMI-A-1" {
 // Layout
 layout {
   always-center-single-column
-  background-color "#12161c"
+  background-color "#12151a"
   gaps 0
 
   focus-ring {
@@ -114,8 +114,8 @@ layout {
 
   border {
     width 1
-    inactive-color "#1b212a"
-    active-color "#5c6370"
+    inactive-color "#1e2026"
+    active-color "#7e8594"
   }
 
   shadow {

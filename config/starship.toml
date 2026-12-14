@@ -25,12 +25,12 @@ vimcmd_symbol  = "[∷](green)"
 
 [fill]
 symbol = "─"
-style = "#212831"
+style = "#24282e"
 
 [git_branch]
 symbol = ""
 format = "[$symbol $branch]($style)"
-style = "#88929f"
+style = "#989fad"
 
 [git_status]
 format = " [$ahead_behind$stashed $all_status]($style) "

@@ -33,7 +33,7 @@ window-rule {
 
   border {
     width 2
-    active-color "#e06c75"
-    inactive-color "#e06c75"
+    active-color "#eb7d86"
+    inactive-color "#eb7d86"
   }
 }

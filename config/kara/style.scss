@@ -1,12 +1,12 @@
-$bar-bg:      #1b212a;
+$bar-bg:      #1e2026;
 $layer-bg:    #050607e6;
-$muted:       #5a6265;
-$muted-text:  #aaaab2;
-$accent:      #b887c0;
-$dim-accent:  #804889;
-$danger:      #d77c73;
-$warning:     #d9a86c;
-$white:       #d5dcde;
+$muted:       #7e8594;
+$muted-text:  #989fad;
+$accent:      #b98ed9;
+$dim-accent:  #9570b0;
+$danger:      #eb7d86;
+$warning:     #d8bd6d;
+$white:       #dadee6;
 
 global {
     font-family: RobotoMono Nerd Font Mono;
@@ -36,8 +36,13 @@ bar {
     .workspaces {
         line-height: 24px;
 
-        .active, .focused { color: $accent; }
-        .empty { color: $muted; }
+        .active, .focused {
+            color: $accent;
+        }
+        .empty {
+            color: $muted;
+            font-weight: normal;
+        }
         .focused-empty { color: $dim-accent; }
         .urgent {
             background-color: $danger;
@@ -103,6 +108,6 @@ osd {
     .progress-bar {
         border-radius: 3px;
         fill-color: $white;
-        background-color: #303a49;
+        background-color: #353943;
     }
 }
